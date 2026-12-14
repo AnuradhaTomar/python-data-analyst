@@ -1,0 +1,17 @@
+OrderID,OrderDate,Customer,Region,Product,Category,Quantity,UnitPrice,DiscountPct,SalesAmount,PaymentMethod
+2001,2025-03-02,Ava Patel,North,Laptop,Electronics,1,899.99,5,854.99,Credit Card
+2002,2025-03-03,Liam Chen,West,Desk,Furniture,2,249.50,10,449.10,PayPal
+2003,2025-03-04,,South,Headphones,Electronics,3,59.99,0,179.97,Debit Card
+2004,2025-03-05,Noah Williams,East,Office Chair,Furniture,1,179.00,15,152.15,Credit Card
+2005,2025-03-06,Emma Johnson,North,Coffee Maker,Appliances,2,79.95,5,151.91,
+2006,2025-03-07,Olivia Brown,West,Notebook,Stationery,10,3.50,0,35.00,Cash
+2007,2025-03-08,Ethan Davis,South,Smartphone,Electronics,1,699.00,5,664.05,Credit Card
+2008,2025-03-09,Mia Wilson,,Monitor,Electronics,2,219.99,10,395.98,Debit Card
+2009,2025-03-10,Lucas Martin,North,Bookshelf,Furniture,,129.99,0,,PayPal
+2010,2025-03-11,Isabella Moore,West,Printer,Electronics,1,159.50,5,151.53,Credit Card
+2011,2025-03-12,James Taylor,South,Desk,Furniture,1,,10,,Debit Card
+2012,2025-03-13,Charlotte Anderson,East,Blender,Appliances,2,49.99,5,94.98,PayPal
+2013,2025-03-14,Benjamin Thomas,North,Pens,Stationery,5,2.99,0,14.95,Cash
+2014,2025-03-15,Amelia Jackson,West,Tablet,Electronics,1,329.00,10,296.10,Credit Card
+2015,2025-03-16,Henry White,South,Sofa,Furniture,1,799.00,15,679.15,
+2016,2025-03-17,Harper Harris,East,Headphones,Electronics,2,59.99,5,113.98,PayPal
