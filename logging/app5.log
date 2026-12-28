@@ -1,0 +1,10 @@
+MyApp-DEBUG-Debug message: Testing program
+MyApp-INFO-Info message: Testing program
+MyApp-WARNING-Warning message: Testing program
+MyApp-ERROR-Error message: Testing program
+MyApp-CRITICAL-Critical message: Testing program
+2026-12-28 06:18:09 - __main__ - INFO - wifi library closing 
+2026-12-28 06:18:09 - __main__ - DEBUG - home file view
+2026-12-28 06:20:57 - __main__ - INFO - wifi library closing 
+2026-12-28 06:25:39 - __main__ - INFO - wifi library closing 
+2026-12-28 06:25:39 - __main__ - DEBUG - home file view

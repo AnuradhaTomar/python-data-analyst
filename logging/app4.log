@@ -18,3 +18,8 @@ MyApp-INFO-Info message: Testing program
 MyApp-WARNING-Warning message: Testing program
 MyApp-ERROR-Error message: Testing program
 MyApp-CRITICAL-Critical message: Testing program
+MyApp-DEBUG-Debug message: Testing program
+MyApp-INFO-Info message: Testing program
+MyApp-WARNING-Warning message: Testing program
+MyApp-ERROR-Error message: Testing program
+MyApp-CRITICAL-Critical message: Testing program
