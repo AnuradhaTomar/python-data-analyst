@@ -3,3 +3,7 @@ ipykernel
 pandas
 matplotlib
 seaborn
+bs4
+streamlit
+flask
+scikit-learn
